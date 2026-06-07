@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hager Ashraf</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        p: '#ff007a',
+                        s: '#00d2ff',
+                        t: '#7000ff'
+                    },
+                    fontFamily: {
+                        outfit: ['Outfit', 'sans-serif'],
+                        poppins: ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;900&family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="./download.jfif">
+    <link rel="stylesheet" href="index.css">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+<body class="bg-[#f0f2f5] text-[#1a1a1a] dark:bg-[#080810] dark:text-white font-poppins antialiased transition-colors duration-500 overflow-x-hidden">
+
+    <!-- Background Orbs -->
+    <div class="orb top-0 left-0 bg-[#ff007a]"></div>
+    <div class="orb bottom-0 right-0 bg-[#7000ff]" style="animation-delay: -5s;"></div>
+
+    <!-- Header / Navigation -->
+    <nav class="fixed w-full z-50 px-6 md:px-10 py-6 flex justify-between items-center backdrop-blur-md border-b border-black/5 dark:border-white/5">
+        <!-- Logo -->
+        <div class="font-outfit font-black text-2xl md:text-3xl tracking-tighter">HAGER<span class="text-s">.</span></div>
+        
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex ml-auto items-center space-x-10 font-bold text-sm uppercase mr-10">
+            <a href="#about" class="hover:text-s transition">About</a>
+            <a href="#skills" class="hover:text-s transition">Skills</a>
+            <a href="#projects" class="hover:text-s transition">Work</a>
+            <a href="#contact" class="hover:text-s transition">Contact</a>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex items-center space-x-4">
+            <button onclick="toggleTheme()" class="glass p-2 rounded-full w-10 h-10 flex items-center justify-center border-none cursor-pointer">
+                <i class="fas fa-moon" id="theme-icon"></i>
+            </button>
+            <button onclick="toggleMenu()" class="md:hidden glass p-2 w-10 h-10 flex items-center justify-center cursor-pointer">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full glass flex flex-col items-center py-6 space-y-4 md:hidden border-t border-black/10 dark:border-white/10">
+            <a href="#about" onclick="toggleMenu()" class="hover:text-s">About</a>
+            <a href="#skills" onclick="toggleMenu()" class="hover:text-s">Skills</a>
+            <a href="#projects" onclick="toggleMenu()" class="hover:text-s">Work</a>
+            <a href="#contact" onclick="toggleMenu()" class="hover:text-s">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex flex-col justify-center items-center text-center px-6 pt-20">
+        <div class="glass p-8 md:p-20 rounded-[2rem] md:rounded-[3rem] max-w-5xl" data-aos="zoom-in">
+            <h2 class="text-s font-bold tracking-[0.3em] uppercase text-[10px] md:text-xs mb-4">MERN Stack Developer</h2>
+            <h1 class="font-outfit text-4xl md:text-8xl font-black mb-6 leading-tight uppercase">
+                Hager <span class="text-transparent bg-clip-text bg-gradient-to-r from-p to-t">Ashraf</span>
+            </h1>
+            <p class="max-w-2xl mx-auto mb-8 text-gray-500 dark:text-gray-400 font-light">Crafting seamless web experiences with MongoDB, Express, React, and Node.js.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#projects" class="btn-grad px-8 md:px-10 py-3 md:py-4 rounded-full font-black text-xs md:text-sm uppercase tracking-widest">My Projects</a>
+                <a href="./Hagar-resume.pdf" download="Hagar_Ashraf_CV.pdf" class="glass px-8 md:px-10 py-3 md:py-4 rounded-full font-black text-xs md:text-sm uppercase border border-p/20 hover:bg-p/10 transition flex items-center justify-center">
+                    Download Resume <i class="fas fa-download ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-32 px-6 max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+        <div class="profile-img shadow-2xl shadow-p/20" data-aos="fade-right">
+            <img src="./photo.jpg" alt="Hager Ashraf" class="w-full h-[500px] object-cover">
+        </div>
+        <div data-aos="fade-left">
+            <h3 class="font-outfit text-4xl md:text-5xl font-black mb-6 italic uppercase tracking-tighter">The Developer</h3>
+            <p class="text-gray-600 dark:text-gray-400 leading-relaxed text-lg mb-6">
+                I am a <b class="text-black dark:text-white">Computer Science</b> graduate from <b class="text-black dark:text-white">Fayoum University (Class of 2025)</b> and a proud <b class="text-black dark:text-white">ITI Trainee</b>. 
+                I specialize in building full-stack applications using the <b class="text-black dark:text-white">MERN Stack</b>. 
+                My focus is on writing clean, scalable code and creating engaging user interfaces.
+            </p>
+            <div class="flex flex-wrap gap-3">
+                <span class="glass px-4 py-2 rounded-xl text-[10px] font-bold uppercase text-p">Full Stack</span>
+                <span class="glass px-4 py-2 rounded-xl text-[10px] font-bold uppercase text-s">ITI Graduate</span>
+                <span class="glass px-4 py-2 rounded-xl text-[10px] font-bold uppercase text-t">CS Background</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-32 px-6 md:px-10 bg-black/[0.02] dark:bg-white/[0.02]">
+        <h3 class="font-outfit text-4xl md:text-5xl font-black text-center mb-20 uppercase tracking-tighter">Technical Arsenal</h3>
+        <div class="max-w-6xl mx-auto grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6">
+            <div class="glass p-6 rounded-[2rem] text-center skill-box" data-aos="fade-up"><i class="fab fa-html5 text-4xl text-orange-500 mb-3"></i><h4 class="font-bold uppercase text-[10px] tracking-widest">HTML5</h4></div>
+            <div class="glass p-6 rounded-[2rem] text-center skill-box" data-aos="fade-up" data-aos-delay="50"><i class="fab fa-css3-alt text-4xl text-blue-500 mb-3"></i><h4 class="font-bold uppercase text-[10px] tracking-widest">CSS3</h4></div>
+            <div class="glass p-6 rounded-[2rem] text-center skill-box" data-aos="fade-up" data-aos-delay="100"><i class="fab fa-js text-4xl text-yellow-400 mb-3"></i><h4 class="font-bold uppercase text-[10px] tracking-widest">JS</h4></div>
+            <div class="glass p-6 rounded-[2rem] text-center skill-box" data-aos="fade-up" data-aos-delay="150"><i class="fas fa-code text-4xl text-blue-600 mb-3"></i><h4 class="font-bold uppercase text-[10px] tracking-widest">TS</h4></div>
+            <div class="glass p-6 rounded-[2rem] text-center skill-box" data-aos="fade-up" data-aos-delay="200"><i class="fab fa-css3 text-4xl text-s mb-3"></i><h4 class="font-bold uppercase text-[10px] tracking-widest">Tailwind</h4></div>
+            <div class="glass p-6 rounded-[2rem] text-center skill-box" data-aos="fade-up" data-aos-delay="250"><i class="fab fa-react text-4xl text-s mb-3"></i><h4 class="font-bold uppercase text-[10px] tracking-widest">React</h4></div>
+            <div class="glass p-6 rounded-[2rem] text-center skill-box" data-aos="fade-up" data-aos-delay="300"><i class="fab fa-angular text-4xl text-red-600 mb-3"></i><h4 class="font-bold uppercase text-[10px] tracking-widest">Angular</h4></div>
+            <div class="glass p-6 rounded-[2rem] text-center skill-box" data-aos="fade-up" data-aos-delay="350"><i class="fab fa-node-js text-4xl text-green-500 mb-3"></i><h4 class="font-bold uppercase text-[10px] tracking-widest">Node.js</h4></div>
+            <div class="glass p-6 rounded-[2rem] text-center skill-box" data-aos="fade-up" data-aos-delay="400"><i class="fas fa-server text-4xl text-gray-400 mb-3"></i><h4 class="font-bold uppercase text-[10px] tracking-widest">Express</h4></div>
+            <div class="glass p-6 rounded-[2rem] text-center skill-box" data-aos="fade-up" data-aos-delay="450"><i class="fas fa-database text-4xl text-green-600 mb-3"></i><h4 class="font-bold uppercase text-[10px] tracking-widest">MongoDB</h4></div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-32 px-6 md:px-10">
+        <h3 class="font-outfit text-4xl md:text-5xl font-black text-center mb-20 uppercase">Featured Projects</h3>
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+            
+            <!-- Project 1: Movie Cinema -->
+            <div class="glass p-5 rounded-[2.5rem] relative group overflow-hidden" data-aos="fade-up">
+                <div class="rounded-[2rem] overflow-hidden aspect-video relative">
+                    <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=800" class="w-full h-full object-cover" alt="Movie Cinema">
+                    <div class="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center gap-6">
+                        <a href="https://github.com/Hagar26/MovieProject" target="_blank" title="View Source Code" class="bg-white text-black p-4 rounded-full hover:scale-110 transition shadow-lg shadow-white/20">
+                            <i class="fab fa-github text-xl"></i>
+                        </a>
+                        <a href="https://movieproject-123.vercel.app" target="_blank" title="Live Demo" class="bg-p text-white p-4 rounded-full hover:scale-110 transition shadow-lg shadow-p/40">
+                            <i class="fas fa-external-link-alt text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="mt-6 px-2">
+                    <h4 class="font-bold text-xl italic uppercase tracking-tighter">Movie Cinema (TMDB)</h4>
+                    <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">Built with React & Tailwind.</p>
+                </div>
+            </div>
+
+            <!-- Project 2: Full-Stack Platform -->
+            <div class="glass p-5 rounded-[2.5rem] relative group overflow-hidden" data-aos="fade-up" data-aos-delay="50">
+                <div class="rounded-[2rem] overflow-hidden aspect-video relative">
+                    <img src="https://images.unsplash.com/photo-1557821552-17105176677c?w=800" class="w-full h-full object-cover" alt="E-commerce">
+                    <div class="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center gap-6">
+                        <a href="https://github.com/Hagar26/E-commerce-project.git" target="_blank" class="bg-white text-black p-4 rounded-full hover:scale-110 transition shadow-lg shadow-white/20">
+                            <i class="fab fa-github text-xl"></i>
+                        </a>
+                        <a href="https://hagar26.github.io/E-commerce-project/" target="_blank" class="bg-p text-white p-4 rounded-full hover:scale-110 transition shadow-lg shadow-p/40">
+                            <i class="fas fa-external-link-alt text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="mt-6 px-2">
+                    <h4 class="font-bold text-xl italic uppercase tracking-tighter">Full-Stack E-commerce</h4>
+                    <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">Built with HTML, CSS, JS, JSON Server.</p>
+                </div>
+            </div>
+
+            <!-- Project 3: Next Project -->
+            <div class="glass p-5 rounded-[2.5rem] relative group overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                <div class="rounded-[2rem] overflow-hidden aspect-video relative">
+                    <img src="./next.png" class="w-full h-full object-cover" alt="Next Project">
+                    <div class="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center gap-6">
+                        <a href="https://github.com/Hagar26/NextProject.git" target="_blank" class="bg-white text-black p-4 rounded-full hover:scale-110 transition shadow-lg shadow-white/20">
+                            <i class="fab fa-github text-xl"></i>
+                        </a>
+                        <a href="https://nextproject-1.vercel.app/" target="_blank" class="bg-p text-white p-4 rounded-full hover:scale-110 transition shadow-lg shadow-p/40">
+                            <i class="fas fa-external-link-alt text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="mt-6 px-2">
+                    <h4 class="font-bold text-xl italic uppercase tracking-tighter">Next Project</h4>
+                    <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">Built with Next, Tailwind, Bootstrap.</p>
+                </div>
+            </div>
+
+            <!-- Project 4: Node Project -->
+            <div class="glass p-5 rounded-[2.5rem] relative group overflow-hidden" data-aos="fade-up" data-aos-delay="150">
+                <div class="rounded-[2rem] overflow-hidden aspect-video relative">
+                    <img src="./download (1).jfif" class="w-full h-full object-cover" alt="Node Project">
+                    <div class="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center gap-6">
+                        <a href="https://github.com/Hagar26/NodeProject.git" target="_blank" class="bg-white text-black p-4 rounded-full hover:scale-110 transition shadow-lg shadow-white/20">
+                            <i class="fab fa-github text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="mt-6 px-2">
+                    <h4 class="font-bold text-xl italic uppercase tracking-tighter">E-commerce Node Project</h4>
+                    <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">Built with Node, Express, JWT, Authorization, Joi.</p>
+                </div>
+            </div>
+
+            <!-- Project 5: Hangman Game -->
+            <div class="glass p-5 rounded-[2.5rem] relative group overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                <div class="rounded-[2rem] overflow-hidden aspect-video relative">
+                    <img src="./download (2).jfif" class="w-full h-full object-cover" alt="Hangman Game">
+                    <div class="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center gap-6">
+                        <a href="https://github.com/Hagar26/ClientSide-Projects.git" target="_blank" class="bg-white text-black p-4 rounded-full hover:scale-110 transition shadow-lg shadow-white/20">
+                            <i class="fab fa-github text-xl"></i>
+                        </a>
+                        <a href="https://hagar26.github.io/ClientSide-Projects/hangman/" target="_blank" class="bg-p text-white p-4 rounded-full hover:scale-110 transition shadow-lg shadow-p/40">
+                            <i class="fas fa-external-link-alt text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="mt-6 px-2">
+                    <h4 class="font-bold text-xl italic uppercase tracking-tighter">Hangman Game</h4>
+                    <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">Built with HTML, CSS, JS.</p>
+                </div>
+            </div>
+
+            <!-- Project 6: Typing Game -->
+            <div class="glass p-5 rounded-[2.5rem] relative group overflow-hidden" data-aos="fade-up" data-aos-delay="250">
+                <div class="rounded-[2rem] overflow-hidden aspect-video relative">
+                    <img src="./download (3).jfif" class="w-full h-full object-cover" alt="Typing Game">
+                    <div class="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center gap-6">
+                        <a href="https://github.com/Hagar26/ClientSide-Projects.git" target="_blank" class="bg-white text-black p-4 rounded-full hover:scale-110 transition shadow-lg shadow-white/20">
+                            <i class="fab fa-github text-xl"></i>
+                        </a>
+                        <a href="https://hagar26.github.io/ClientSide-Projects/typing-game/" target="_blank" class="bg-p text-white p-4 rounded-full hover:scale-110 transition shadow-lg shadow-p/40">
+                            <i class="fas fa-external-link-alt text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="mt-6 px-2">
+                    <h4 class="font-bold text-xl italic uppercase tracking-tighter">Typing Game</h4>
+                    <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">Built with HTML, CSS, JS.</p>
+                </div>
+            </div>
+
+            <!-- Project 7: Breakout Game -->
+            <div class="glass p-5 rounded-[2.5rem] relative group overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+                <div class="rounded-[2rem] overflow-hidden aspect-video relative">
+                    <img src="./download (4).jfif" class="w-full h-full object-cover" alt="Breakout Game">
+                    <div class="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center gap-6">
+                        <a href="https://github.com/Hagar26/Breakout.git" target="_blank" class="bg-white text-black p-4 rounded-full hover:scale-110 transition shadow-lg shadow-white/20">
+                            <i class="fab fa-github text-xl"></i>
+                        </a>
+                        <a href="https://hagar26.github.io/Breakout/" target="_blank" class="bg-p text-white p-4 rounded-full hover:scale-110 transition shadow-lg shadow-p/40">
+                            <i class="fas fa-external-link-alt text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="mt-6 px-2">
+                    <h4 class="font-bold text-xl italic uppercase tracking-tighter">Breakout Game</h4>
+                    <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">Built with HTML, CSS, JS.</p>
+                </div>
+            </div>
+
+            <!-- Project 8: GYM Landing Page -->
+            <div class="glass p-5 rounded-[2.5rem] relative group overflow-hidden" data-aos="fade-up" data-aos-delay="350">
+                <div class="rounded-[2rem] overflow-hidden aspect-video relative">
+                    <!-- حطي هنا صورة الـ GYM المناسبة مثلاً gym.png أو لينك خارجي -->
+                    <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?w=800" class="w-full h-full object-cover" alt="GYM Project">
+                    <div class="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center gap-6">
+                        <a href="https://github.com/Hagar26/GYM-APP.git" target="_blank" class="bg-white text-black p-4 rounded-full hover:scale-110 transition shadow-lg shadow-white/20">
+                            <i class="fab fa-github text-xl"></i>
+                        </a>
+                        <a href="https://gymapp-tau-indol.vercel.app/" target="_blank" class="bg-p text-white p-4 rounded-full hover:scale-110 transition shadow-lg shadow-p/40">
+                            <i class="fas fa-external-link-alt text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="mt-6 px-2">
+                    <h4 class="font-bold text-xl italic uppercase tracking-tighter">GYM Fitness</h4>
+                    <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">Responsive Fitness Landing Page.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="py-32 px-6">
+        <div class="max-w-4xl mx-auto glass p-8 md:p-16 rounded-[3rem]" data-aos="fade-up">
+            <h3 class="font-outfit text-4xl md:text-5xl font-black text-center mb-4 uppercase italic">Get In Touch</h3>
+            <p class="text-center text-gray-500 dark:text-gray-400 mb-12">Have a project in mind? Let's build something amazing together.</p>
+            <form action="https://formspree.io/f/mqenkqzn" method="POST" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="space-y-2">
+                    <label class="text-[10px] uppercase font-bold tracking-widest ml-2 opacity-60">Full Name</label>
+                    <input type="text" placeholder="Enter your name" class="glass-input text-black dark:text-white">
+                </div>
+                <div class="space-y-2">
+                    <label class="text-[10px] uppercase font-bold tracking-widest ml-2 opacity-60">Email Address</label>
+                    <input type="email" placeholder="user@example.com" name="email" class="glass-input text-black dark:text-white">
+                </div>
+                <div class="md:col-span-2 space-y-2">
+                    <label class="text-[10px] uppercase font-bold tracking-widest ml-2 opacity-60">Your Message</label>
+                    <textarea rows="5" placeholder="Enter your message here" class="glass-input text-black dark:text-white resize-none"></textarea>
+                </div>
+                <div class="md:col-span-2 text-center mt-4">
+                    <button type="submit" class="btn-grad px-12 py-4 rounded-full font-black text-sm uppercase tracking-widest w-full md:w-auto cursor-pointer">
+                        Send Message <i class="fas fa-paper-plane ml-2"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 px-10 glass border-t border-black/5 dark:border-white/10 rounded-t-[3rem] md:rounded-t-[4rem] text-center">
+        <div class="flex justify-center gap-8 mb-8">
+            <a href="https://github.com/Hagar26" target="_blank" class="text-2xl hover:text-p transition"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/hagar-ashraf-ahmed-712861358/" target="_blank" class="text-2xl hover:text-s transition"><i class="fab fa-linkedin"></i></a>
+            <a href="mailto:hager@example.com" class="text-2xl hover:text-t transition"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p class="text-[10px] tracking-[0.5em] font-bold opacity-40 uppercase">© 2026 Designed & Developed by Hager Ashraf</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
